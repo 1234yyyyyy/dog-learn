@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>狗狗學習</title>
-<meta name="description" content="狗狗學習：三個用圖片玩的學習小遊戲：跑酷版、料理版和柴柴怎麼了。">
+<meta name="description" content="狗狗學習：四個用圖片玩的學習小遊戲：跑酷版、料理版、柴柴怎麼了和柴柴變裝秀。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐶</text></svg>">
 <style>
   :root{
     --bg1:#fff4e3; --bg2:#ffe0c2;
     --ink:#4a3324; --muted:#8a6b55;
     --card:#fffdf8; --line:#3b2a20;
-    --run:#5cc2e8; --cook:#f39a4a; --emo:#8a6cf0;
+    --run:#5cc2e8; --cook:#f39a4a; --emo:#8a6cf0; --dress:#e8559a;
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
@@ -31,8 +31,8 @@
   h1 .paw{display:inline-block; transform:translateY(2px)}
   header p{margin:10px 0 0; color:var(--muted); font-size:clamp(15px,2.2vw,19px)}
   main{
-    width:100%; max-width:1200px;
-    display:grid; grid-template-columns:repeat(3,1fr); gap:26px;
+    width:100%; max-width:1040px;
+    display:grid; grid-template-columns:repeat(2,1fr); gap:26px;
   }
   a.card{
     display:flex; flex-direction:column; text-decoration:none; color:inherit;
@@ -66,6 +66,7 @@
   .run .btn{background:var(--run)}
   .cook .btn{background:var(--cook)}
   .emo .btn{background:var(--emo)}
+  .dress .btn{background:var(--dress)}
   footer{margin-top:34px; color:var(--muted); font-size:14px; text-align:center}
   @media (max-width:1000px) and (min-width:761px){
     main{grid-template-columns:1fr 1fr}
@@ -113,6 +114,17 @@
       <div class="body">
         <h2>柴柴怎麼了</h2>
         <p class="desc">看柴柴的表情、點線索，猜猜牠為什麼會這樣、接下來會發生什麼事；練習推理和想像力。</p>
+        <span class="btn">開始玩 ▶</span>
+      </div>
+    </a>
+    <a class="card dress" href="dressup.html">
+      <div class="shot">
+        <img src="thumb_dressup.jpg" alt="柴柴變裝秀 遊戲畫面" width="960" height="540">
+        <span class="tag">👗 變裝版</span>
+      </div>
+      <div class="body">
+        <h2>柴柴變裝秀</h2>
+        <p class="desc">看目標人物，把對的帽子、衣服和道具拖到柴柴身上，學每樣東西的小知識；還有自由搭配拍照模式。</p>
         <span class="btn">開始玩 ▶</span>
       </div>
     </a>
